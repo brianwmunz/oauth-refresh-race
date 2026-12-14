@@ -1,0 +1,30 @@
+{
+  "name": "oauth-refresh-race",
+  "version": "1.0.0",
+  "description": "What happens when 20 requests refresh the same OAuth token, and how to fix it",
+  "scripts": {
+    "acme": "tsx src/acme/server.ts",
+    "naive": "tsx src/naive.ts",
+    "fixed": "tsx src/fixed.ts",
+    "workers:memory": "tsx src/workers.ts memory",
+    "workers:postgres": "tsx src/workers.ts postgres",
+    "db:up": "docker compose up -d",
+    "typecheck": "tsc --noEmit",
+    "fire": "tsx src/fire-prismatic.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "type": "module"
+}
