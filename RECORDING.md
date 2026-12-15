@@ -56,7 +56,7 @@ clear && npm run -s fire -- <webhook URL>
 
 3. Prismatic: the instance's executions list (all green), then the connection's logs showing the refreshes.
 
-With `ACCESS_TTL=120`, Prismatic refreshes about once a minute, so the refreshes show up in the Acme pane and the connection logs while you talk.
+With `ACCESS_TTL=120`, Prismatic refreshes every couple of minutes, so the refreshes show up in the Acme pane and the connection logs while you talk.
 
 ## Sections 6 and 7
 

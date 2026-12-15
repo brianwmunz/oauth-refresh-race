@@ -67,7 +67,7 @@ Acme is a demo. No persistence, no real security.
 
 ## The Prismatic version
 
-The `prismatic/` folder has the two files you need for a code-native integration with an OAuth 2.0 connection to Acme, and a flow that lists widgets. The flow has no lock, no refresh logic and no token storage. Prismatic refreshes the connection's token outside of your executions, once it's about halfway through its lifetime.
+The `prismatic/` folder has the two files you need for a code-native integration with an OAuth 2.0 connection to Acme, and a flow that lists widgets. The flow has no lock, no refresh logic and no token storage. Prismatic refreshes the connection's token outside of your executions, before it expires.
 
 1. Expose Acme publicly so Prismatic can reach the token URL and API, for example `ngrok http 4000`.
 2. Scaffold an integration: `prism integrations:init acme-oauth-demo`, then `cd acme-oauth-demo && npm install`.
