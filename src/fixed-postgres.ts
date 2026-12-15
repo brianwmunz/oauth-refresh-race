@@ -25,7 +25,9 @@ export async function getToken(pool: pg.Pool, connectionId: string): Promise<str
 
     // 1 + 2. Lock this connection's row and read the latest version of it.
     const { rows } = await client.query<db.CredentialRow>(
-      `SELECT * FROM credentials WHERE connection_id = $1 FOR UPDATE`,
+      `SELECT * FROM credentials
+        WHERE connection_id = $1
+        FOR UPDATE`,
       [connectionId],
     );
     const current = rows[0];
