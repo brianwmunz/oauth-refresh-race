@@ -2,6 +2,8 @@
 
 A small, runnable demo of the OAuth refresh-token race, and how to fix it.
 
+> **This is an example repo.** It's companion code for a video walkthrough of the concepts below: why the race happens, the three-step fix, and what changes when a platform handles the refresh for you. It's built to be read, run and poked at, not dropped into production as-is.
+
 When a provider rotates refresh tokens (every refresh returns a new one and the old one stops working), the usual "if expired, refresh" code works fine one request at a time. Send 20 requests at the same customer's connection right as the token expires, and they all try to refresh with the same refresh token. One wins, the rest fail with `invalid_grant`, and if the provider treats reuse as theft, the whole connection dies.
 
 This repo lets you watch that happen, then fix it.
