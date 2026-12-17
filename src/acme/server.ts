@@ -4,7 +4,7 @@
 //   - Access tokens expire after ACCESS_TTL seconds.
 //   - Refresh tokens ROTATE. Every refresh returns a new refresh token and the old one stops working.
 //   - Reusing an old refresh token is treated as a stolen token: the whole token family is revoked,
-//     so even the newest refresh token stops working (the "dead connection" in the video).
+//     so even the newest refresh token stops working (the "dead connection" you see at the end of `npm run naive`).
 //   - Refreshes take REFRESH_LATENCY_MS, like a real network call, which is what opens the race window.
 //
 // Not a real auth server. No persistence, no security. Demo use only.
